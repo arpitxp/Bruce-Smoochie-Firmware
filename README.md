@@ -1,3 +1,9 @@
+## Bruce Smoochie ESP32-S3 build
+
+This fork includes a dedicated `bruce-smoochie-s3` profile for the custom ESP32-S3-WROOM-1 N16R8 project. Follow the [Smoochie build and wiring guide](SMOOCHIE_BUILD.md). The upstream `smoochiee-board` profile targets different hardware.
+
+For the battery gauge correction, move display RES to GPIO43 and connect the midpoint of the two 100 kΩ battery-divider resistors to GPIO10 (ADC1). Do not use GPIO42 for battery sensing.
+
 ![Bruce Main Menu](./media/pictures/bruce_banner.jpg)
 
 # :shark: Bruce
